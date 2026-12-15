@@ -3,7 +3,7 @@ set -ex
 START_COMMAND="/opt/crealityprint/AppRun"
 PGREP="CrealityPrint"
 export MAXIMIZE="true"
-export MAXIMIZE_NAME="Creality Print"
+export MAXIMIZE_NAME="Untitled"
 MAXIMIZE_SCRIPT=$STARTUPDIR/maximize_window.sh
 DEFAULT_ARGS=""
 ARGS=${APP_ARGS:-$DEFAULT_ARGS}
